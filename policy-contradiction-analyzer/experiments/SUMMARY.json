@@ -1,0 +1,38 @@
+[
+  {
+    "experiment": "e5",
+    "model": "roberta",
+    "accuracy": 0.7850467289719626,
+    "macro_f1": 0.6902236649838551,
+    "weighted_f1": 0.7844072020562832,
+    "contradiction_precision": 0.5454545454545454,
+    "contradiction_recall": 0.375,
+    "contradiction_f1": 0.4444444444444444,
+    "n_validation": 321,
+    "checkpoint_folder_in_drive": "https://drive.google.com/drive/folders/1KG2LitaWPxBP6_i_9E3bNzlj74zxd7Lb"
+  },
+  {
+    "experiment": "e7",
+    "model": "roberta",
+    "accuracy": 0.7725856697819314,
+    "macro_f1": 0.6896347602356626,
+    "weighted_f1": 0.7774156080133094,
+    "contradiction_precision": 0.5,
+    "contradiction_recall": 0.4375,
+    "contradiction_f1": 0.4666666666666667,
+    "n_validation": 321,
+    "checkpoint_folder_in_drive": "https://drive.google.com/drive/folders/1wH6mIxiFPsWnzRRaM5OJUYnlNjWvH17X"
+  },
+  {
+    "experiment": "e8",
+    "model": "roberta",
+    "accuracy": 0.7757009345794392,
+    "macro_f1": 0.6680018722699557,
+    "weighted_f1": 0.7768227547481057,
+    "contradiction_precision": 0.4,
+    "contradiction_recall": 0.375,
+    "contradiction_f1": 0.3870967741935484,
+    "n_validation": 321,
+    "checkpoint_folder_in_drive": "https://drive.google.com/drive/folders/1za_s5MZKsdtmgKxZ_EH6icYxXW-ZV6uW"
+  }
+]

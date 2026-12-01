@@ -1,0 +1,49 @@
+{
+    "experiment": "E8_RoBERTa_Class_Weighted",
+    "model": "FacebookAI/roberta-base",
+    "seed": 42,
+    "max_length": 256,
+    "batch_size": 8,
+    "epochs": 5,
+    "learning_rate": 1e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "training_examples": 2885,
+    "validation_examples": 321,
+    "best_epoch": 5,
+    "accuracy": 0.7757009345794392,
+    "macro_f1": 0.6680018722699557,
+    "weighted_f1": 0.7768227547481057,
+    "class_weights": {
+        "contradiction": 4.974137931034483,
+        "different context": 1.4689409368635438,
+        "inconsistent": 0.9948275862068966,
+        "neutral": 0.473261154855643
+    },
+    "confusion_matrix": [
+        [
+            6,
+            3,
+            6,
+            1
+        ],
+        [
+            0,
+            48,
+            6,
+            1
+        ],
+        [
+            8,
+            11,
+            51,
+            11
+        ],
+        [
+            1,
+            10,
+            14,
+            144
+        ]
+    ]
+}

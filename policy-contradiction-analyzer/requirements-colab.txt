@@ -1,0 +1,10 @@
+torch
+transformers
+accelerate
+datasets
+pandas
+numpy
+scikit-learn
+matplotlib
+tqdm
+openpyxl
